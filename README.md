@@ -1,4 +1,4 @@
-This GitHub repository provides the flux solutions and supplementary clarifications for the manuscript “Isolated $\mathcal{N}=1$, $D=4$ Minkowski Vacua”, submitted to arXiv by **G. Bruno De Luca** and **Muthusamy Rajaguru**.
+This GitHub repository provides the flux solutions and supplementary clarifications for the manuscript “Isolated $\mathcal{N}=1$, $D=4$ Minkowski Vacua”, by **G. Bruno De Luca** and **Muthusamy Rajaguru** ([arXiv:2612.19035](https://arxiv.org/abs/2612.19035)).
 
 ## Flux solutions
 
